@@ -9,6 +9,7 @@ fetch(url)
         picc.src = data.url;
         picc.alt = data.title;
         document.getElementById("describe").textContent = data.explanation;
+        document.getElementById("titttle").textContent = data.title;
         console.log(data);
     })
     .catch(error => console.error('Error fetching', error));

@@ -1,0 +1,32 @@
+#hovedBox
+{
+    display: flex;
+    flex-direction: row;
+}
+
+#picture
+{
+    max-width: 58rem;
+    max-height: 58rem;
+}
+
+#sidebar
+{
+    display: flex;
+    flex-direction: column;
+
+    border: 5px solid black;
+    padding: 5px;
+}
+
+#titttle
+{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+#describe
+{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
