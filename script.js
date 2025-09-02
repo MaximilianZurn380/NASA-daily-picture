@@ -6,6 +6,7 @@ fetch(url)
     .then(data => {
         document.getElementById("picture").src = data.url;
         document.getElementById("picture").alt = data.title;
+        document.getElementById("describe").textContent = data.explanation;
         console.log(data);
     })
     .catch(error => console.error('Error fetching', error));
