@@ -1,5 +1,10 @@
-const APIkey = "ApaytUeDgubp6YaRWKFa5gbjKHxcU8RuHqJJbJfg";
+import dotenv from 'dotenv';
+dotenv.config();
+
+const APIkey = process.env.NASA_API_KEY;
+//const APIkey = "ApaytUeDgubp6YaRWKFa5gbjKHxcU8RuHqJJbJfg";
 const url = `https://api.nasa.gov/planetary/apod?api_key=${APIkey}`;
+console.log(APIkey);
 
 const picc = document.getElementById("picture");
 
