@@ -6,7 +6,7 @@
 
 #picture
 {
-    max-width: 58rem;
+    max-width: 58vw;
     max-height: 58rem;
 }
 
@@ -19,7 +19,7 @@
     padding: 5px;
 }
 
-#titttle
+#title
 {
     margin-left: 1rem;
     margin-right: 1rem;
@@ -29,4 +29,5 @@
 {
     margin-left: 1rem;
     margin-right: 1rem;
+    line-height: 1.5;
 }
